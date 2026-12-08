@@ -1,0 +1,69 @@
+{
+  "encoder": "emilyalsentzer/Bio_ClinicalBERT",
+  "labels": 64,
+  "loss": "asl",
+  "epochs": 3,
+  "desc_init": true,
+  "train_size": 1200,
+  "train_seconds": 3757.8,
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 33.59668597221375,
+      "dev_micro_f1@0.5": 0.3838443396226415
+    },
+    {
+      "epoch": 1,
+      "loss": 2.483887337843577,
+      "dev_micro_f1@0.5": 0.7885021097046413
+    },
+    {
+      "epoch": 2,
+      "loss": 0.7083641866842906,
+      "dev_micro_f1@0.5": 0.8833194096351991
+    }
+  ],
+  "test": {
+    "raw_model": {
+      "precision": 0.9094602437608822,
+      "recall": 0.9855345911949686,
+      "f1": 0.9459704195593118,
+      "macro_f1": 0.8888544053531142
+    },
+    "with_assertion_filter": {
+      "precision": 0.9099883855981417,
+      "recall": 0.9855345911949686,
+      "f1": 0.946256038647343
+    },
+    "with_assertion_and_guidelines": {
+      "precision": 0.928226779252111,
+      "recall": 0.9679245283018868,
+      "f1": 0.9476600985221675,
+      "macro_f1": 0.9159689198774839,
+      "hierarchical": {
+        "precision": 0.9423172550969667,
+        "recall": 0.9768041237113402,
+        "f1": 0.9592508225765628
+      }
+    },
+    "precision_at_5": 0.7405000329017639,
+    "evidence_hit_rate": 0.99617102744097,
+    "guideline_violation_rate_raw": 0.1825,
+    "guideline_violation_rate_final": 0.0,
+    "conformal_recall": {
+      "calibration": {
+        "alpha": 0.05,
+        "lam": 0.7805,
+        "n": 400,
+        "calib_miss_rate": 0.04759523809523809,
+        "mean_set_size": 3.8975,
+        "feasible": true
+      },
+      "test": {
+        "miss_rate": 0.03998214285714286,
+        "mean_set_size": 3.9225,
+        "full_recall_fraction": 0.8475
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "base": "emilyalsentzer/Bio_ClinicalBERT",
+  "heldout_recall@5_before": 0.6052631578947368,
+  "heldout_recall@5_after": 0.868421052631579,
+  "final_loss": 0.13751408457756042
+}
